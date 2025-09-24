@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Trading Simulation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./auth/user-auth.css">
+    <link rel="stylesheet" href="./marketdata/stock-data.css">
+    <link rel="stylesheet" href="./portfolio/portfolio.css">
+    <link rel="stylesheet" href="./portfolio-summary/portfolio-summary.css">
+    <link rel="stylesheet" href="./portfolio-chart/portfolio-chart.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">StockSim</div>
+            <ul class="nav-links">
+                <li><a href="#" id="nav-dashboard">Dashboard</a></li>
+                <li><a href="#" id="nav-portfolio">Portfolio</a></li>
+                <li><a href="#" id="nav-reports">Reports</a></li>
+                <li><a href="#" id="nav-deposit">Deposit</a></li>
+                <li id="account-nav">
+                    <a href="#" id="nav-account">Account &#9662;</a>
+                    <ul id="account-dropdown" style="display:none; position:absolute; background:#fff; border:1px solid #ccc; right:0; min-width:120px; z-index:100;">
+                        <li><a href="#" id="nav-profile">Profile</a></li>
+                        <li><a href="#" id="nav-logout">Logout</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" id="nav-auth">Login / Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="app-container">
+        <!-- Content will be loaded dynamically here -->
+    </main>
+
+    <script type="module" src="./main/main.js"></script>
+</body>
+</html>

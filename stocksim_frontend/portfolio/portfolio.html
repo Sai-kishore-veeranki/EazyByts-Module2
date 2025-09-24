@@ -1,0 +1,28 @@
+<html>
+<div class="portfolio-container">
+    <h2 class="section-title">My Portfolio</h2>
+    <div id="portfolio-list" class="portfolio-grid">
+        <!-- User's portfolio data will be dynamically loaded here -->
+        <p class="loading-message">Loading portfolio data...</p>
+    </div>
+
+    <div class="trade-section">
+        <h2 class="section-title">Buy / Sell Stocks</h2>
+        <form id="trade-form">
+            <div class="form-group">
+                <label for="trade-symbol">Stock Symbol:</label>
+                <input type="text" id="trade-symbol" required>
+            </div>
+            <div class="form-group">
+                <label for="trade-quantity">Quantity:</label>
+                <input type="number" id="trade-quantity" min="1" required>
+            </div>
+            <div class="form-buttons">
+                <button type="button" id="buy-button" class="buy-button">Buy</button>
+                <button type="button" id="sell-button" class="sell-button">Sell</button>
+            </div>
+        </form>
+        <p id="trade-message"></p>
+    </div>
+</div>
+</html>

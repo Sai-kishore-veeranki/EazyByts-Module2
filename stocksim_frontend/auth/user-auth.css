@@ -1,0 +1,165 @@
+#auth-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.12);
+    border: 1px solid rgba(255,255,255,0.18);
+    font-family: Arial, sans-serif;
+}
+
+#auth-forms, #deposit-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+#deposit-amount{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+
+
+h2, h3 {
+    text-align: center;
+    color: #1976d2;
+    font-weight: 700;
+    margin-bottom: 25px; /* Added spacing */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Increased gap for better spacing between fields */
+}
+
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%; /* Ensures they fill the container */
+    padding: 14px; /* More padding for easier clicking */
+    border: 1px solid #e2e8f0;
+    border-radius: 8px; /* Softer corners */
+    font-size: 16px;
+    background-color: #f8fafc;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4c51bf; /* Accent color on focus */
+    box-shadow: 0 0 0 3px rgba(76, 81, 191, 0.2); /* A soft blue glow */
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4c51bf; /* A more modern, vibrant blue */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+    background-color: #383e8b; /* Slightly darker hover state */
+    transform: translateY(-2px); /* Subtle lift on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+#auth-forms, #deposit-section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* More space between forms/sections */
+    align-items: center;
+}
+
+#reg-message, #login-message, #deposit-message {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: 500;
+    color: #4a5568;
+}
+#deposit-section {
+    display: none; /* Keep this as it is controlled by your JS */
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+}
+
+#deposit-section h1 {
+    font-size: 2rem;
+    color: #1a202c;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+#deposit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#deposit-amount {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #f8fafc;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#deposit-amount:focus {
+    outline: none;
+    border-color: #4c51bf;
+    box-shadow: 0 0 0 3px rgba(76, 81, 191, 0.2);
+}
+
+#deposit-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4c51bf;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+#deposit-form button:hover {
+    background-color: #383e8b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+#deposit-message {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    font-weight: 500;
+    color: #4a5568;
+}

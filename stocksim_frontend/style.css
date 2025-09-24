@@ -1,0 +1,417 @@
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        padding: 1rem 0.5rem;
+        align-items: flex-start;
+    }
+    .nav-links {
+        flex-direction: column !important;
+        gap: 1rem;
+        width: 100%;
+        align-items: flex-start;
+    }
+    .nav-links li {
+        width: 100%;
+    }
+    .logo {
+        margin-bottom: 1rem;
+    }
+    #app-container {
+        padding: 1rem 0.2rem;
+        min-width: 0;
+        max-width: 100vw;
+    }
+    .dashboard-card, .glass-card, .summary-card, .holding-summary-card, .profile-info, .auth-container {
+        padding: 1rem 0.7rem;
+        margin-bottom: 1rem;
+        min-width: 0;
+        max-width: 100vw;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0.5rem 0.2rem;
+    }
+    .logo {
+        font-size: 1.2rem;
+    }
+    .dashboard-card, .glass-card, .summary-card, .holding-summary-card, .profile-info, .auth-container {
+        padding: 0.5rem 0.2rem;
+        font-size: 0.95rem;
+    }
+    #app-container {
+        padding: 0.5rem 0.1rem;
+    }
+}
+.dashboard-card, .glass-card, .summary-card, .holding-summary-card, .profile-info, .auth-container {
+    background: rgba(255,255,255,0.16);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.12);
+    backdrop-filter: blur(18px) saturate(180%);
+    -webkit-backdrop-filter: blur(18px) saturate(180%);
+    border: 1.5px solid rgba(255,255,255,0.22);
+    padding: 2rem 2.5rem;
+    margin-bottom: 2rem;
+    transition: box-shadow 0.3s, transform 0.3s;
+    color: #222;
+}
+
+.dashboard-card:hover, .glass-card:hover, .summary-card:hover, .holding-summary-card:hover, .profile-info:hover, .auth-container:hover {
+    box-shadow: 0 12px 36px 0 rgba(31, 38, 135, 0.22);
+    transform: translateY(-4px) scale(1.02);
+}
+/* Minimal hover effect for navbar links */
+.nav-links a:hover, .nav-links a:focus {
+    background: rgba(255,255,255,0.18);
+    color: #ff0000;
+    text-decoration: none;
+}
+/* 🌟 General Body & Layout */
+body {
+    text-align: center;
+    
+    
+}
+
+/* 🧭 Header & Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #1a237e 0%, #1976d2 100%);
+    background-color: rgba(26, 35, 126, 0.92);
+    backdrop-filter: blur(15px); /* The key to the "frosted glass" look */
+    -webkit-backdrop-filter: blur(15px); /* For Safari support */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 1rem 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+/* Logo Styling */
+.logo {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #00520e;
+}
+
+/* Nav Links Horizontal Layout */
+.nav-links {
+    list-style: none;
+    display: flex !important; /* This is the fix. It forces a horizontal layout */
+    flex-direction: row !important; /* This is the fix. It forces a horizontal layout */
+    align-items: center;
+    gap: 1.8rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+/* Navigation Link Styling */
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 8px;
+    transition: all 0.4s ease-in-out;
+}
+
+/* Dynamic Hover Effect for Links */
+
+/* Account Dropdown */
+#account-nav {
+    cursor: pointer;
+}
+
+#account-dropdown {
+    list-style-type: none;
+    display: none;
+    position: absolute;
+    top: 110%;
+
+    .navbar {
+        background: rgba(255,255,255,0.15);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        backdrop-filter: blur(12px);
+        border-radius: 16px;
+        border: 1px solid rgba(255,255,255,0.18);
+        padding: 0.5rem 2rem;
+        margin: 1rem auto 2rem auto;
+        max-width: 1100px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    right: 0;
+    background: #ffffff;
+    min-width: 180px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e2e8f0;
+
+    .logo {
+        font-size: 2rem;
+        font-weight: bold;
+        color: #2d3a4b;
+        letter-spacing: 2px;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    animation: fadeIn 0.25s ease-in-out;
+    z-index: 1000;
+}
+
+#account-nav.show #account-dropdown {
+    display: block;
+}
+
+#account-dropdown li a {
+    display: block;
+
+    .nav-links {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        margin: 0;
+        padding: 0;
+    }
+
+    padding: 12px 20px;
+    color: #2d3748;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+#account-dropdown li a:hover {
+    background-color: #f1f5f9;
+    color: #1a202c;
+
+
+    .nav-links a {
+        color: #2d3a4b;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1.1rem;
+        padding: 0.5rem 1.2rem;
+        border-radius: 12px;
+        transition: background 0.25s cubic-bezier(.4,2,.3,1), color 0.2s, box-shadow 0.25s;
+        position: relative;
+        z-index: 1;
+        box-shadow: none;
+    }
+    .nav-links a:hover, .nav-links a:focus {
+        background: rgba(255,255,255,0.45);
+        color: #0077ff;
+        box-shadow: 0 4px 18px rgba(0, 119, 255, 0.18);
+        outline: none;
+        transform: translateY(-2px) scale(1.04);
+    }
+
+    #account-dropdown li a {
+        display: block;
+        padding: 0.5rem 1.5rem;
+        color: #2d3a4b;
+        border-radius: 10px;
+        transition: background 0.18s, color 0.18s, transform 0.18s;
+    }
+    #account-dropdown li a:hover, #account-dropdown li a:focus {
+        background: rgba(0,119,255,0.12);
+        color: #0077ff;
+        transform: scale(1.03);
+        outline: none;
+    }
+
+}
+
+/* Buttons inside Nav */
+.nav-links button {
+
+    #account-dropdown {
+        background: rgba(255,255,255,0.25);
+        backdrop-filter: blur(10px);
+        border-radius: 14px;
+        box-shadow: 0 4px 24px rgba(31,38,135,0.12);
+        border: 1px solid rgba(255,255,255,0.18);
+        padding: 0.5rem 0;
+    }
+
+    background-color: #4a5568;
+    color: #ffffff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s ease-in-out, box-shadow 0.3s;
+}
+
+.nav-links button:hover {
+    background-color: #2d3748;
+    transform: scale(1.05); /* Slight scale up */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); /* Deeper shadow on hover */
+
+    #account-dropdown li a {
+        display: block;
+        padding: 0.5rem 1.5rem;
+        color: #2d3a4b;
+        border-radius: 10px;
+        transition: background 0.2s, color 0.2s;
+    }
+    #account-dropdown li a:hover {
+        background: rgba(0,119,255,0.08);
+        color: #0077ff;
+    }
+
+}
+
+/* 🧱 Main Content */
+#app-container {
+    padding: 2rem;
+    margin: 0 auto;
+
+    main#app-container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+    }
+}
+
+/* Card Styling */
+.card {
+    background: rgba(0, 72, 78, 0.989);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    backdrop-filter: blur(14px) saturate(180%);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    border: 1px solid rgba(255,255,255,0.18);
+    padding: 2rem 2.5rem;
+    margin-bottom: 2rem;
+    transition: box-shadow 0.3s, transform 0.3s;
+    color: #222;
+}
+
+.card:hover {
+    box-shadow: 0 12px 36px 0 rgb(3, 85, 0);
+    transform: translateY(-4px) scale(1.02);
+}
+
+.card:hover {
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        margin-top: 1rem;
+    }
+    input, button {
+        font-size: 1rem;
+        padding: 0.7rem 1.2rem;
+        border-radius: 10px;
+        border: none;
+        outline: none;
+        background: rgba(255,255,255,0.45);
+        box-shadow: 0 2px 8px rgba(31,38,135,0.08);
+        transition: box-shadow 0.2s, background 0.2s;
+    }
+    input:focus {
+        background: rgba(255,255,255,0.65);
+        box-shadow: 0 2px 12px rgba(0,119,255,0.12);
+    }
+    button {
+        background: linear-gradient(90deg, #0077ff 0%, #00c6ff 100%);
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 2px 12px rgba(0,119,255,0.10);
+        border: none;
+        transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+    }
+    button:hover, button:focus {
+        background: linear-gradient(90deg, #0055cc 0%, #00aaff 100%);
+        box-shadow: 0 4px 18px rgba(0,119,255,0.18);
+        transform: scale(1.04);
+    }
+
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+}
+
+/* Headings */
+
+    .auth-switch a {
+        color: #0077ff;
+        text-decoration: underline;
+        cursor: pointer;
+        transition: color 0.2s;
+    }
+    .auth-switch a:hover {
+        color: #0055cc;
+    }
+
+    .profile-info p {
+        font-size: 1.1rem;
+        margin: 0.5rem 0;
+        color: #2d3a4b;
+    }
+
+    .dashboard-card {
+        margin-top: 2rem;
+    }
+
+h2, h3 {
+    color: #2d3748;
+    margin-bottom: 1rem;
+}
+
+/* Smooth Dropdown Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive: Collapse Nav on Small Screens */
+@media (max-width: 900px) {
+    .nav-links {
+        display: none !important;
+        flex-direction: column !important;
+        background-color: #1a202c;
+        position: absolute;
+        top: 100%;
+
+    @media (max-width: 700px) {
+        .navbar {
+            flex-direction: column;
+            padding: 1rem 0.5rem;
+        }
+        main#app-container {
+            padding: 1rem 0.2rem;
+        }
+        .glass-card, .profile-info, .auth-container, .dashboard-card {
+            padding: 1rem 0.7rem;
+        }
+    }
+        right: 0;
+        width: 200px;
+        border-radius: 0 0 10px 10px;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .nav-links.show {
+        display: flex !important;
+    }
+}
